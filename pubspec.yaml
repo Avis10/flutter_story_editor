@@ -24,7 +24,7 @@ dependencies:
   flutter_keyboard_visibility: ^6.0.0
   vector_math: ^2.1.4
   font_awesome_flutter: 11.0.0
-  material_design_icons_flutter: ^7.0.7296
+  flutter_material_design_icons: ^3.1.0+7447
   video_player: ^2.10.0
   video_trimmer: ^5.0.0
   image_cropper: ^9.1.0
